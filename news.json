@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T20:28:38.593334+00:00",
+  "updated_at": "2026-11-29T01:32:19.742765+00:00",
   "articles": [
     {
       "id": "f176402e869190c9",
@@ -28,7 +28,7 @@
     {
       "id": "600e90e648800e38",
       "title_en": "Utley has been trending toward HOF election. Here's why he belongs",
-      "title_ja": "ユトリー選手は殿堂入り候補として注目を集めています。彼が殿堂入りにふさわしい理由はこちら",
+      "title_ja": "ユトリーは殿堂入り候補として注目を集めています。彼が殿堂入りにふさわしい理由はこちら",
       "url": "https://www.mlb.com/phillies/news/chase-utley-case-for-2027-hall-of-fame-class",
       "source": "MLB.com",
       "published_at": "2026-11-28T00:14:59.935000+00:00"
@@ -36,7 +36,7 @@
     {
       "id": "d5e1e53cb24ca402",
       "title_en": "Three 200-K aces? Only 1 team's projected for it",
-      "title_ja": "20万ドル級のエースが3人？1チームのみが達成すると予想されています",
+      "title_ja": "200,000ドル獲得の3つのエース？1チームのみが達成すると予想されています",
       "url": "https://www.mlb.com/phillies/news/phillies-projected-for-three-200-strikeout-pitchers-in-2027",
       "source": "MLB.com",
       "published_at": "2026-11-25T21:09:39.214000+00:00"
@@ -44,7 +44,7 @@
     {
       "id": "ed3a705720f1d12c",
       "title_en": "Each team's best single-game performance of '26",
-      "title_ja": "2026年シーズンの各チームの1試合あたりの最高成績",
+      "title_ja": "2026年シーズンの各チームの単一試合における最高成績",
       "url": "https://www.mlb.com/phillies/news/each-team-s-best-single-game-performance-in-2026",
       "source": "MLB.com",
       "published_at": "2026-11-28T03:06:41.634000+00:00"
@@ -84,7 +84,7 @@
     {
       "id": "907680eb1187de15",
       "title_en": "Phanta Claus Returns! Phillies announce Thanksgiving Weekend holiday shopping events, fan experiences & savings, Nov. 27-29",
-      "title_ja": "ファンタクロースが帰ってきます！フィリーズが感謝祭の週末のホリデーショッピングイベント、ファン体験、お得情報を発表。11月27日～29日",
+      "title_ja": "ファンタクロースが帰ってきます！フィリーズが11月27日～29日の感謝祭週末のホリデーショッピングイベント、ファン体験、お得な情報を発表",
       "url": "https://www.mlb.com/phillies/news/phillies-thanksgiving-weekend-holiday-shopping-events",
       "source": "MLB.com",
       "published_at": "2026-11-23T15:06:00+00:00"
@@ -92,7 +92,7 @@
     {
       "id": "ba37eed8f7ad3f38",
       "title_en": "Each MLB club's best prospect acquired via trade",
-      "title_ja": "トレードで獲得した各MLB球団の有望選手",
+      "title_ja": "トレードで獲得した各MLB球団の最高の有望選手",
       "url": "https://www.mlb.com/phillies/news/best-prospects-who-were-trade-acquisitions",
       "source": "MLB.com",
       "published_at": "2026-11-26T00:00:00+00:00"
@@ -100,7 +100,7 @@
     {
       "id": "614161eb0e2bd51f",
       "title_en": "Why Schwarber's path to 500 home runs would be nearly unprecedented",
-      "title_ja": "シュワーバー選手が500本塁打を達成する道のりがほぼ前例のないものとなる理由",
+      "title_ja": "シュワーバー選手が500本塁打を達成する道がほぼ前例のないものとなる理由",
       "url": "https://www.mlb.com/phillies/news/kyle-schwarber-s-unusual-path-to-500-home-runs",
       "source": "MLB.com",
       "published_at": "2026-11-22T21:08:15.236000+00:00"
@@ -132,7 +132,7 @@
     {
       "id": "df5148dcd7b766e1",
       "title_en": "Ranking the Top 30 prospects from the '26 Fall League campaign",
-      "title_ja": "2026年秋季リーグ戦のトップ30プロスペクトをランキング",
+      "title_ja": "2026年秋季リーグ戦のトップ30プロスペクトのランキング",
       "url": "https://www.mlb.com/phillies/news/top-30-arizona-fall-league-prospects-2026",
       "source": "MLB.com",
       "published_at": "2026-11-20T00:00:00+00:00"
@@ -172,7 +172,7 @@
     {
       "id": "146e452b5e8d66f9",
       "title_en": "Here's the 2026 All-Arizona Fall League Team",
-      "title_ja": "2026年アリゾナ・フォールリーグのオールスターチームはこちらです",
+      "title_ja": "2026年アリゾナ・フォールリーグのオールスターチームはこちら",
       "url": "https://www.mlb.com/phillies/news/all-arizona-fall-league-team-2026",
       "source": "MLB.com",
       "published_at": "2026-11-18T03:00:00+00:00"
@@ -188,7 +188,7 @@
     {
       "id": "2476671706ed0666",
       "title_en": "Can McFarlane establish himself as long-term setup option?",
-      "title_ja": "マクファーレンは長期的なスターターとして確立できるか？",
+      "title_ja": "マクファーレンは長期的なスターターとして定着できるか？",
       "url": "https://www.mlb.com/phillies/news/alex-mcfarlane-outlook-for-phillies-2027",
       "source": "MLB.com",
       "published_at": "2026-11-15T13:29:56.044000+00:00"
