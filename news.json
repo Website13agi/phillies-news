@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T18:32:44.937010+00:00",
+  "updated_at": "2026-11-30T01:08:20.047649+00:00",
   "articles": [
     {
       "id": "f176402e869190c9",
@@ -26,9 +26,17 @@
       "published_at": "2026-11-18T00:00:00+00:00"
     },
     {
+      "id": "9aedd557c6c36fc6",
+      "title_en": "Every team's longest home run of 2026",
+      "title_ja": "2026年、各チームの最長本塁打",
+      "url": "https://www.mlb.com/phillies/news/longest-home-run-for-each-mlb-team-in-2026",
+      "source": "MLB.com",
+      "published_at": "2026-11-30T01:00:00+00:00"
+    },
+    {
       "id": "600e90e648800e38",
       "title_en": "Utley has been trending toward HOF election. Here's why he belongs",
-      "title_ja": "ユトリーは殿堂入り候補として注目を集めています。彼が殿堂入りにふさわしい理由はこちらです",
+      "title_ja": "ユトリーは殿堂入り候補として注目を集めています。彼が殿堂入りにふさわしい理由はこちら",
       "url": "https://www.mlb.com/phillies/news/chase-utley-case-for-2027-hall-of-fame-class",
       "source": "MLB.com",
       "published_at": "2026-11-28T00:14:59.935000+00:00"
@@ -36,7 +44,7 @@
     {
       "id": "d5e1e53cb24ca402",
       "title_en": "Three 200-K aces? Only 1 team's projected for it",
-      "title_ja": "200,000ドル級のエース3人？1チームのみが達成すると予想されています",
+      "title_ja": "20万ドル獲得の3つのエース？1チームのみが達成すると予想されています",
       "url": "https://www.mlb.com/phillies/news/phillies-projected-for-three-200-strikeout-pitchers-in-2027",
       "source": "MLB.com",
       "published_at": "2026-11-25T21:09:39.214000+00:00"
@@ -52,7 +60,7 @@
     {
       "id": "ed3a705720f1d12c",
       "title_en": "Each team's best single-game performance of '26",
-      "title_ja": "2026年シーズン、各チームの1試合あたりの最高成績",
+      "title_ja": "2026年シーズンの各チームの単一試合における最高成績",
       "url": "https://www.mlb.com/phillies/news/each-team-s-best-single-game-performance-in-2026",
       "source": "MLB.com",
       "published_at": "2026-11-28T03:06:41.634000+00:00"
@@ -66,20 +74,20 @@
       "published_at": "2026-11-26T05:00:00+00:00"
     },
     {
-      "id": "8592af1bc824d0b4",
-      "title_en": "Phils raise more than $1.2 million with annual Sleep Out at the Ballpark event",
-      "title_ja": "フィリーズ、毎年恒例の「Sleep Out at the Ballpark」イベントで120万ドル以上を調達",
-      "url": "https://www.mlb.com/phillies/news/phillies-host-annual-sleep-out-at-the-ballpark",
-      "source": "MLB.com",
-      "published_at": "2026-11-24T14:18:25.447000+00:00"
-    },
-    {
       "id": "3f91d4c204f9aeb6",
       "title_en": "Latest Phillies injuries & transactions",
       "title_ja": "フィリーズの最新の負傷者情報と選手の移籍情報",
       "url": "https://www.mlb.com/phillies/news/phillies-injuries-and-roster-moves",
       "source": "MLB.com",
       "published_at": "2026-11-20T23:49:00+00:00"
+    },
+    {
+      "id": "8592af1bc824d0b4",
+      "title_en": "Phils raise more than $1.2 million with annual Sleep Out at the Ballpark event",
+      "title_ja": "フィリーズが毎年開催する「Sleep Out at the Ballpark」イベントで120万ドル以上を調達",
+      "url": "https://www.mlb.com/phillies/news/phillies-host-annual-sleep-out-at-the-ballpark",
+      "source": "MLB.com",
+      "published_at": "2026-11-24T14:18:25.447000+00:00"
     },
     {
       "id": "cbc81a19561ff7b7",
@@ -92,7 +100,7 @@
     {
       "id": "907680eb1187de15",
       "title_en": "Phanta Claus Returns! Phillies announce Thanksgiving Weekend holiday shopping events, fan experiences & savings, Nov. 27-29",
-      "title_ja": "ファンタクロースが帰ってきます！フィリーズが感謝祭の週末のホリデーショッピングイベント、ファン体験、お得情報を発表。11月27日～29日",
+      "title_ja": "ファンタクロースが帰ってきます！フィリーズが11月27日～29日の感謝祭週末のホリデーショッピングイベント、ファン体験、お得情報を発表",
       "url": "https://www.mlb.com/phillies/news/phillies-thanksgiving-weekend-holiday-shopping-events",
       "source": "MLB.com",
       "published_at": "2026-11-23T15:06:00+00:00"
@@ -100,7 +108,7 @@
     {
       "id": "ba37eed8f7ad3f38",
       "title_en": "Each MLB club's best prospect acquired via trade",
-      "title_ja": "トレードで獲得した各MLB球団の有望選手",
+      "title_ja": "トレードで獲得した各MLB球団の最高の有望選手",
       "url": "https://www.mlb.com/phillies/news/best-prospects-who-were-trade-acquisitions",
       "source": "MLB.com",
       "published_at": "2026-11-26T00:00:00+00:00"
@@ -108,7 +116,7 @@
     {
       "id": "614161eb0e2bd51f",
       "title_en": "Why Schwarber's path to 500 home runs would be nearly unprecedented",
-      "title_ja": "シュワーバー選手が500本塁打を達成する道がほぼ前例のないものとなる理由",
+      "title_ja": "シュワーバー選手が500本塁打を達成する道のりが、ほぼ前例のないものとなる理由",
       "url": "https://www.mlb.com/phillies/news/kyle-schwarber-s-unusual-path-to-500-home-runs",
       "source": "MLB.com",
       "published_at": "2026-11-22T21:08:15.236000+00:00"
@@ -124,7 +132,7 @@
     {
       "id": "d13aea4fb1406b4a",
       "title_en": "De La Cruz among players non-tendered by Phillies",
-      "title_ja": "フィリーズが契約更新を提示しなかった選手の中にデ・ラ・クルス",
+      "title_ja": "フィリーズが契約更新を見送った選手の中にデ・ラ・クルス",
       "url": "https://www.mlb.com/phillies/news/bryan-de-la-cruz-among-players-non-tendered-by-phillies",
       "source": "MLB.com",
       "published_at": "2026-11-20T23:44:30.440000+00:00"
@@ -148,7 +156,7 @@
     {
       "id": "679904c4e8912ec3",
       "title_en": "Phillies protect rising prospect Rincon from Rule 5 Draft",
-      "title_ja": "フィリーズ、有望株リンコン選手をルール5ドラフトから保護",
+      "title_ja": "フィリーズ、有望株リンコンをルール5ドラフトから保護",
       "url": "https://www.mlb.com/phillies/news/bryan-rincon-phillies-40-man-roster-rule-5-draft2026",
       "source": "MLB.com",
       "published_at": "2026-11-17T21:47:15.610000+00:00"
@@ -172,7 +180,7 @@
     {
       "id": "dac470d1d8e427ea",
       "title_en": "Outfielder, lefty reliever on Phillies' shopping list this offseason",
-      "title_ja": "フィリーズの今オフの補強リストには外野手と左投げのセットアッパー",
+      "title_ja": "フィリーズの今オフの補強リストには外野手と左投げのセットアッパーが",
       "url": "https://www.mlb.com/phillies/news/phillies-to-shop-for-outfielder-lefty-reliever-in-2026-offseason",
       "source": "MLB.com",
       "published_at": "2026-11-17T14:45:00+00:00"
@@ -192,14 +200,6 @@
       "url": "https://www.mlb.com/phillies/news/baseball-hall-of-fame-ballot-2027",
       "source": "MLB.com",
       "published_at": "2026-11-16T17:04:53.491000+00:00"
-    },
-    {
-      "id": "2476671706ed0666",
-      "title_en": "Can McFarlane establish himself as long-term setup option?",
-      "title_ja": "マクファーレンは長期的なスターターとして確立できるか？",
-      "url": "https://www.mlb.com/phillies/news/alex-mcfarlane-outlook-for-phillies-2027",
-      "source": "MLB.com",
-      "published_at": "2026-11-15T13:29:56.044000+00:00"
     }
   ]
 }
