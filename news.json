@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:40:49.166219+00:00",
+  "updated_at": "2026-12-05T08:48:54.755572+00:00",
   "articles": [
     {
       "id": "f176402e869190c9",
@@ -7,7 +7,7 @@
       "title_ja": "フィリーズのプレスリリース",
       "url": "https://www.mlb.com/phillies/news/topic/phillies-press-releases",
       "source": "MLB.com",
-      "published_at": "2026-11-24T00:00:00+00:00"
+      "published_at": "2026-12-04T00:00:00+00:00"
     },
     {
       "id": "872bf5359c768da8",
@@ -15,7 +15,15 @@
       "title_ja": "フィリーズの歴代ランキング＆トリビア",
       "url": "https://www.mlb.com/phillies/news/topic/phillies-history-trivia",
       "source": "MLB.com",
-      "published_at": "2026-12-03T00:00:00+00:00"
+      "published_at": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "id": "a39244b2e078af16",
+      "title_en": "Here are the biggest comebacks in Phillies history",
+      "title_ja": "フィリーズの歴史上最大のカムバックをご紹介します",
+      "url": "https://www.mlb.com/phillies/news/biggest-comebacks-in-phillies-history",
+      "source": "MLB.com",
+      "published_at": "2026-12-05T02:58:54.778000+00:00"
     },
     {
       "id": "3876a64513c47aa8",
@@ -26,20 +34,20 @@
       "published_at": "2026-02-10T01:11:00+00:00"
     },
     {
-      "id": "7b5f537b50412f0c",
-      "title_en": "The Padres-Phillies game that ended at 4:40 a.m.",
-      "title_ja": "午前4時40分に終了したパドレス対フィリーズの試合",
-      "url": "https://www.mlb.com/phillies/news/remembering-padres-phillies-marathon-game-in-1993",
-      "source": "MLB.com",
-      "published_at": "2026-12-04T17:40:37.322000+00:00"
-    },
-    {
       "id": "27d9f6cabdec5049",
       "title_en": "FAQ on CBA negotiations between MLB and MLBPA",
       "title_ja": "MLBとMLBPA間のCBA交渉に関するよくある質問",
       "url": "https://www.mlb.com/phillies/news/why-is-there-a-lockout-in-mlb-2026-27",
       "source": "MLB.com",
       "published_at": "2026-12-02T05:05:34.890000+00:00"
+    },
+    {
+      "id": "7b5f537b50412f0c",
+      "title_en": "The Padres-Phillies game that ended at 4:40 a.m.",
+      "title_ja": "午前4時40分に終了したパドレス対フィリーズの試合",
+      "url": "https://www.mlb.com/phillies/news/remembering-padres-phillies-marathon-game-in-1993",
+      "source": "MLB.com",
+      "published_at": "2026-12-04T17:40:37.322000+00:00"
     },
     {
       "id": "a14ff7758d11453c",
@@ -52,7 +60,7 @@
     {
       "id": "ef011cba90a089eb",
       "title_en": "Top 10 moments in Citizens Bank Park history",
-      "title_ja": "シチズンズ・バンク・パークの歴史における上位10の瞬間",
+      "title_ja": "シチズンズ・バンク・パークの歴史におけるトップ10の瞬間",
       "url": "https://www.mlb.com/phillies/news/citizens-bank-park-best-moments",
       "source": "MLB.com",
       "published_at": "2026-11-05T15:57:00+00:00"
