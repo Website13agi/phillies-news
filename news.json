@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:15:50.231480+00:00",
+  "updated_at": "2026-12-09T02:00:18.838074+00:00",
   "articles": [
     {
       "id": "f176402e869190c9",
@@ -20,7 +20,7 @@
     {
       "id": "be9a046f872efae6",
       "title_en": "This amazing Phillies pitching performance remains one of a kind",
-      "title_ja": "フィリーズのこの素晴らしい投球は、今でも類まれなものとして語り継がれています。",
+      "title_ja": "フィリーズのこの素晴らしい投球は、今でも唯一無二のものです。",
       "url": "https://www.mlb.com/phillies/news/chris-short-pitches-15-scoreless-innings-strikes-out-18-for-phillies",
       "source": "MLB.com",
       "published_at": "2026-12-07T22:26:10.020000+00:00"
@@ -28,7 +28,7 @@
     {
       "id": "2822cc40c32d5354",
       "title_en": "Ranking the Phillies' top 5 catchers",
-      "title_ja": "フィリーズのトップ5キャッチャーのランキング",
+      "title_ja": "フィリーズのトップ5キャッチャーランキング",
       "url": "https://www.mlb.com/phillies/news/phillies-catchers-all-time-best",
       "source": "MLB.com",
       "published_at": "2026-12-07T17:09:00+00:00"
@@ -42,9 +42,17 @@
       "published_at": "2026-12-02T05:05:34.890000+00:00"
     },
     {
+      "id": "7a3a3be4c6df3e1c",
+      "title_en": "The Minor League phase of the Rule 5 Draft is tomorrow -- here’s what to know",
+      "title_ja": "ルール5ドラフトのマイナーリーグ段階は明日です。知っておくべきことは次のとおりです。",
+      "url": "https://www.mlb.com/phillies/news/rule-5-draft-2026-minor-league-phase-preview",
+      "source": "MLB.com",
+      "published_at": "2026-12-08T15:37:22.368000+00:00"
+    },
+    {
       "id": "a39244b2e078af16",
       "title_en": "Here are the biggest comebacks in Phillies history",
-      "title_ja": "フィリーズの歴史上最大のカムバックをご紹介します",
+      "title_ja": "フィリーズの歴史上最大の逆転劇をご紹介します",
       "url": "https://www.mlb.com/phillies/news/biggest-comebacks-in-phillies-history",
       "source": "MLB.com",
       "published_at": "2026-12-05T02:58:54.778000+00:00"
@@ -52,7 +60,7 @@
     {
       "id": "3876a64513c47aa8",
       "title_en": "Best Phillies player to wear each uni number",
-      "title_ja": "各背番号をつけた歴代最高のフィリーズ選手",
+      "title_ja": "各ユニフォーム番号を着用した最高のフィリーズ選手",
       "url": "https://www.mlb.com/phillies/news/best-phillies-players-by-uniform-number",
       "source": "MLB.com",
       "published_at": "2026-02-10T01:11:00+00:00"
@@ -92,7 +100,7 @@
     {
       "id": "a76686f7a3f790de",
       "title_en": "Phillies' all-time retired numbers",
-      "title_ja": "フィリーズの歴代永久欠番",
+      "title_ja": "フィリーズの永久欠番",
       "url": "https://www.mlb.com/phillies/news/philadelphia-phillies-retired-numbers-c300197226",
       "source": "MLB.com",
       "published_at": "2026-11-09T21:01:00+00:00"
