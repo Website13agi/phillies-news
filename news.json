@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-10T05:29:50.257710+00:00",
+  "updated_at": "2026-12-10T21:15:08.793849+00:00",
   "articles": [
     {
       "id": "f176402e869190c9",
       "title_en": "Phillies Press Releases",
-      "title_ja": "フィリーズのプレスリリース",
+      "title_ja": "Phillies Press Releases",
       "url": "https://www.mlb.com/phillies/news/topic/phillies-press-releases",
       "source": "MLB.com",
       "published_at": "2026-12-04T00:00:00+00:00"
@@ -12,47 +12,55 @@
     {
       "id": "872bf5359c768da8",
       "title_en": "Phillies All-Time Lists & Trivia",
-      "title_ja": "フィリーズの歴代ランキング＆トリビア",
+      "title_ja": "Phillies All-Time Lists & Trivia",
       "url": "https://www.mlb.com/phillies/news/topic/phillies-history-trivia",
       "source": "MLB.com",
       "published_at": "2026-12-09T00:00:00+00:00"
     },
     {
+      "id": "e3d98b3b33b97a8d",
+      "title_en": "Dominant debuts: Phils who starred instantly",
+      "title_ja": "Dominant debuts: Phils who starred instantly",
+      "url": "https://www.mlb.com/phillies/news/phillies-best-debut-seasons",
+      "source": "MLB.com",
+      "published_at": "2026-12-10T15:46:00+00:00"
+    },
+    {
       "id": "b2b461d812deea2f",
       "title_en": "Rowand laid it all on the line for 'The Catch' -- and captured Philly hearts",
-      "title_ja": "ローランドは「ザ・キャッチ」のためにすべてを賭け、フィラデルフィアの心を掴みました",
+      "title_ja": "Rowand laid it all on the line for 'The Catch' -- and captured Philly hearts",
       "url": "https://www.mlb.com/phillies/news/aaron-rowand-crashes-into-fence-to-make-catch-in-2006",
       "source": "MLB.com",
       "published_at": "2026-12-09T20:42:09.110000+00:00"
     },
     {
-      "id": "771d331a95219952",
-      "title_en": "Breaking down the results from the Minor League phase of the Rule 5 Draft",
-      "title_ja": "ルール5ドラフトのマイナーリーグ段階の結果を詳細に解説",
-      "url": "https://www.mlb.com/phillies/news/2026-rule-5-draft-minor-league-phase",
-      "source": "MLB.com",
-      "published_at": "2026-12-09T20:58:00+00:00"
-    },
-    {
       "id": "27d9f6cabdec5049",
       "title_en": "FAQ on CBA negotiations between MLB and MLBPA",
-      "title_ja": "MLBとMLBPA間のCBA交渉に関するよくある質問",
+      "title_ja": "FAQ on CBA negotiations between MLB and MLBPA",
       "url": "https://www.mlb.com/phillies/news/why-is-there-a-lockout-in-mlb-2026-27",
       "source": "MLB.com",
       "published_at": "2026-12-02T05:05:34.890000+00:00"
     },
     {
+      "id": "771d331a95219952",
+      "title_en": "Complete results of the 2026 Rule 5 Draft",
+      "title_ja": "Complete results of the 2026 Rule 5 Draft",
+      "url": "https://www.mlb.com/phillies/news/2026-rule-5-draft-minor-league-phase",
+      "source": "MLB.com",
+      "published_at": "2026-12-09T20:58:00+00:00"
+    },
+    {
       "id": "ae61048671f60ab1",
       "title_en": "The youngest ranked hitting prospect in each farm system",
-      "title_ja": "各ファームシステムで最も若いランクの有望な打者",
+      "title_ja": "The youngest ranked hitting prospect in each farm system",
       "url": "https://www.mlb.com/phillies/news/youngest-ranked-hitting-prospect-on-each-team-2026",
       "source": "MLB.com",
-      "published_at": "2026-12-10T02:00:00+00:00"
+      "published_at": "2026-12-10T15:15:00+00:00"
     },
     {
       "id": "be9a046f872efae6",
       "title_en": "This amazing Phillies pitching performance remains one of a kind",
-      "title_ja": "フィリーズのこの素晴らしい投球は、今でも唯一無二のものです。",
+      "title_ja": "This amazing Phillies pitching performance remains one of a kind",
       "url": "https://www.mlb.com/phillies/news/chris-short-pitches-15-scoreless-innings-strikes-out-18-for-phillies",
       "source": "MLB.com",
       "published_at": "2026-12-07T22:26:10.020000+00:00"
@@ -60,7 +68,7 @@
     {
       "id": "2822cc40c32d5354",
       "title_en": "Ranking the Phillies' top 5 catchers",
-      "title_ja": "フィリーズのトップ5捕手をランキング",
+      "title_ja": "Ranking the Phillies' top 5 catchers",
       "url": "https://www.mlb.com/phillies/news/phillies-catchers-all-time-best",
       "source": "MLB.com",
       "published_at": "2026-12-07T17:09:00+00:00"
@@ -68,7 +76,7 @@
     {
       "id": "a39244b2e078af16",
       "title_en": "Here are the biggest comebacks in Phillies history",
-      "title_ja": "フィリーズの歴史上最大の逆転劇をご紹介します",
+      "title_ja": "Here are the biggest comebacks in Phillies history",
       "url": "https://www.mlb.com/phillies/news/biggest-comebacks-in-phillies-history",
       "source": "MLB.com",
       "published_at": "2026-12-05T02:58:54.778000+00:00"
@@ -76,7 +84,7 @@
     {
       "id": "3876a64513c47aa8",
       "title_en": "Best Phillies player to wear each uni number",
-      "title_ja": "各背番号を着用したフィリーズの歴代ベスト選手",
+      "title_ja": "Best Phillies player to wear each uni number",
       "url": "https://www.mlb.com/phillies/news/best-phillies-players-by-uniform-number",
       "source": "MLB.com",
       "published_at": "2026-02-10T01:11:00+00:00"
@@ -84,7 +92,7 @@
     {
       "id": "7b5f537b50412f0c",
       "title_en": "The Padres-Phillies game that ended at 4:40 a.m.",
-      "title_ja": "午前4時40分に終了したパドレス対フィリーズの試合",
+      "title_ja": "The Padres-Phillies game that ended at 4:40 a.m.",
       "url": "https://www.mlb.com/phillies/news/remembering-padres-phillies-marathon-game-in-1993",
       "source": "MLB.com",
       "published_at": "2026-12-04T17:40:37.322000+00:00"
@@ -92,7 +100,7 @@
     {
       "id": "a14ff7758d11453c",
       "title_en": "Phils' best free-agent deal of all time? Pete Rose",
-      "title_ja": "フィリーズ史上最高のフリーエージェント契約は？ピート・ローズ",
+      "title_ja": "Phils' best free-agent deal of all time? Pete Rose",
       "url": "https://www.mlb.com/phillies/news/pete-rose-is-phillies-best-free-agent-signing-c214171022",
       "source": "MLB.com",
       "published_at": "2026-12-04T17:01:00+00:00"
@@ -100,7 +108,7 @@
     {
       "id": "ef011cba90a089eb",
       "title_en": "Top 10 moments in Citizens Bank Park history",
-      "title_ja": "シチズンズ・バンク・パークの歴史におけるベスト10の瞬間",
+      "title_ja": "Top 10 moments in Citizens Bank Park history",
       "url": "https://www.mlb.com/phillies/news/citizens-bank-park-best-moments",
       "source": "MLB.com",
       "published_at": "2026-11-05T15:57:00+00:00"
@@ -108,7 +116,7 @@
     {
       "id": "14865e2b8b62bcde",
       "title_en": "10 biggest trades in Phillies history",
-      "title_ja": "フィリーズの歴史上最大のトレード10件",
+      "title_ja": "10 biggest trades in Phillies history",
       "url": "https://www.mlb.com/phillies/news/10-biggest-trades-in-phillies-history-c301104222",
       "source": "MLB.com",
       "published_at": "2026-11-06T16:57:00+00:00"
@@ -116,7 +124,7 @@
     {
       "id": "a76686f7a3f790de",
       "title_en": "Phillies' all-time retired numbers",
-      "title_ja": "フィリーズの永久欠番",
+      "title_ja": "Phillies' all-time retired numbers",
       "url": "https://www.mlb.com/phillies/news/philadelphia-phillies-retired-numbers-c300197226",
       "source": "MLB.com",
       "published_at": "2026-11-09T21:01:00+00:00"
@@ -124,7 +132,7 @@
     {
       "id": "9088d115f310c384",
       "title_en": "10 players you forgot played for the Phillies",
-      "title_ja": "フィリーズでプレーしたことを忘れていた10人の選手",
+      "title_ja": "10 players you forgot played for the Phillies",
       "url": "https://www.mlb.com/phillies/news/10-players-you-forgot-were-phillies-c303548326",
       "source": "MLB.com",
       "published_at": "2021-12-01T21:49:00+00:00"
