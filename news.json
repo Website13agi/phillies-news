@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T13:51:04.783571+00:00",
+  "updated_at": "2026-12-15T11:12:37.784675+00:00",
   "articles": [
     {
       "id": "f176402e869190c9",
@@ -15,23 +15,23 @@
       "title_ja": "フィリーズの歴代ランキング＆トリビア",
       "url": "https://www.mlb.com/phillies/news/topic/phillies-history-trivia",
       "source": "MLB.com",
-      "published_at": "2026-12-12T00:00:00+00:00"
+      "published_at": "2026-12-14T00:00:00+00:00"
     },
     {
-      "id": "e3d98b3b33b97a8d",
-      "title_en": "Dominant debuts: Phils who starred instantly",
-      "title_ja": "圧倒的なデビュー：すぐにスターとなったフィリーズの選手たち",
-      "url": "https://www.mlb.com/phillies/news/phillies-best-debut-seasons",
+      "id": "efdf87a7167b2c40",
+      "title_en": "Phillies’ Top 5 first basemen",
+      "title_ja": "フィリーズのトップ5ファーストベースマン",
+      "url": "https://www.mlb.com/phillies/news/phillies-all-time-best-first-basemen",
       "source": "MLB.com",
-      "published_at": "2026-12-10T15:46:00+00:00"
+      "published_at": "2026-12-14T15:44:00+00:00"
     },
     {
-      "id": "b2b461d812deea2f",
-      "title_en": "Rowand laid it all on the line for 'The Catch' -- and captured Philly hearts",
-      "title_ja": "ローランド選手は「ザ・キャッチ」のためにすべてを賭け、フィラデルフィアの心を掴みました",
-      "url": "https://www.mlb.com/phillies/news/aaron-rowand-crashes-into-fence-to-make-catch-in-2006",
+      "id": "e4ed22e6ed1d861f",
+      "title_en": "Philly phone tag: Rose passes Musial in '81, then chats up Reagan",
+      "title_ja": "フィラデルフィアの電話のやり取り：ローズが1981年にミュージアルを追い抜き、その後レーガンと会話",
+      "url": "https://www.mlb.com/phillies/news/when-pete-rose-set-nl-hits-record",
       "source": "MLB.com",
-      "published_at": "2026-12-09T20:42:09.110000+00:00"
+      "published_at": "2026-12-14T21:19:15.080000+00:00"
     },
     {
       "id": "27d9f6cabdec5049",
@@ -42,12 +42,36 @@
       "published_at": "2026-12-02T05:05:34.890000+00:00"
     },
     {
+      "id": "1c528c1156d62b93",
+      "title_en": "Community Heroes Honored at Annual Phillies Charities, Inc. Holiday Reception",
+      "title_ja": "フィリーズ・チャリティーズ株式会社の年次ホリデーレセプションでコミュニティヒーローを称える",
+      "url": "https://www.mlb.com/phillies/news/community-heroes-honored-at-annual-phillies-charities-inc-holiday-reception",
+      "source": "MLB.com",
+      "published_at": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "id": "e3d98b3b33b97a8d",
+      "title_en": "Dominant debuts: Phils who starred instantly",
+      "title_ja": "圧倒的なデビュー：すぐにスターとなったフィリーズの選手たち",
+      "url": "https://www.mlb.com/phillies/news/phillies-best-debut-seasons",
+      "source": "MLB.com",
+      "published_at": "2026-12-10T15:46:00+00:00"
+    },
+    {
       "id": "771d331a95219952",
       "title_en": "Complete results of the 2026 Rule 5 Draft",
       "title_ja": "2026年ルール5ドラフトの全結果",
       "url": "https://www.mlb.com/phillies/news/2026-rule-5-draft-minor-league-phase",
       "source": "MLB.com",
       "published_at": "2026-12-09T20:58:00+00:00"
+    },
+    {
+      "id": "b2b461d812deea2f",
+      "title_en": "Rowand laid it all on the line for 'The Catch' -- and captured Philly hearts",
+      "title_ja": "ローランドは「ザ・キャッチ」のためにすべてを賭け、フィラデルフィアの心を掴みました",
+      "url": "https://www.mlb.com/phillies/news/aaron-rowand-crashes-into-fence-to-make-catch-in-2006",
+      "source": "MLB.com",
+      "published_at": "2026-12-09T20:42:09.110000+00:00"
     },
     {
       "id": "ae61048671f60ab1",
@@ -68,7 +92,7 @@
     {
       "id": "2822cc40c32d5354",
       "title_en": "Ranking the Phillies' top 5 catchers",
-      "title_ja": "フィリーズのトップ5捕手をランキング",
+      "title_ja": "フィリーズのトップ5キャッチャーランキング",
       "url": "https://www.mlb.com/phillies/news/phillies-catchers-all-time-best",
       "source": "MLB.com",
       "published_at": "2026-12-07T17:09:00+00:00"
@@ -76,7 +100,7 @@
     {
       "id": "a39244b2e078af16",
       "title_en": "Here are the biggest comebacks in Phillies history",
-      "title_ja": "フィリーズの歴史上最大の逆転劇をご紹介します",
+      "title_ja": "フィリーズの歴史上最大のカムバックをご紹介します",
       "url": "https://www.mlb.com/phillies/news/biggest-comebacks-in-phillies-history",
       "source": "MLB.com",
       "published_at": "2026-12-05T02:58:54.778000+00:00"
