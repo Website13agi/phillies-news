@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T11:12:37.784675+00:00",
+  "updated_at": "2026-12-16T05:09:44.987138+00:00",
   "articles": [
     {
       "id": "f176402e869190c9",
@@ -7,7 +7,7 @@
       "title_ja": "フィリーズのプレスリリース",
       "url": "https://www.mlb.com/phillies/news/topic/phillies-press-releases",
       "source": "MLB.com",
-      "published_at": "2026-12-04T00:00:00+00:00"
+      "published_at": "2026-12-15T00:00:00+00:00"
     },
     {
       "id": "872bf5359c768da8",
@@ -16,6 +16,30 @@
       "url": "https://www.mlb.com/phillies/news/topic/phillies-history-trivia",
       "source": "MLB.com",
       "published_at": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "id": "17ff4dc5f0927075",
+      "title_en": "Phillies announce personnel moves in player development department",
+      "title_ja": "フィリーズ、選手育成部門の人事異動を発表",
+      "url": "https://www.mlb.com/phillies/news/phillies-make-changes-to-player-development-staff",
+      "source": "MLB.com",
+      "published_at": "2026-12-15T17:44:53.615000+00:00"
+    },
+    {
+      "id": "8ec89361f7676232",
+      "title_en": "Who will be the No. 1 prospect in each system one year from now?",
+      "title_ja": "1年後、各組織でナンバーワンのプロスペクトとなるのは誰でしょうか？",
+      "url": "https://www.mlb.com/phillies/news/predicting-each-team-s-top-prospect-at-end-of-2027",
+      "source": "MLB.com",
+      "published_at": "2026-12-16T00:00:00+00:00"
+    },
+    {
+      "id": "27d9f6cabdec5049",
+      "title_en": "FAQ on CBA negotiations between MLB and MLBPA",
+      "title_ja": "MLBとMLBPAのCBA交渉に関するよくある質問",
+      "url": "https://www.mlb.com/phillies/news/why-is-there-a-lockout-in-mlb-2026-27",
+      "source": "MLB.com",
+      "published_at": "2026-12-02T05:05:34.890000+00:00"
     },
     {
       "id": "efdf87a7167b2c40",
@@ -28,23 +52,15 @@
     {
       "id": "e4ed22e6ed1d861f",
       "title_en": "Philly phone tag: Rose passes Musial in '81, then chats up Reagan",
-      "title_ja": "フィラデルフィアの電話のやり取り：ローズが1981年にミュージアルを追い抜き、その後レーガンと会話",
+      "title_ja": "フィラデルフィアの電話のやり取り：ローズが1981年にミュージアルを抜き、その後レーガンと会話",
       "url": "https://www.mlb.com/phillies/news/when-pete-rose-set-nl-hits-record",
       "source": "MLB.com",
       "published_at": "2026-12-14T21:19:15.080000+00:00"
     },
     {
-      "id": "27d9f6cabdec5049",
-      "title_en": "FAQ on CBA negotiations between MLB and MLBPA",
-      "title_ja": "MLBとMLBPA間のCBA交渉に関するよくある質問",
-      "url": "https://www.mlb.com/phillies/news/why-is-there-a-lockout-in-mlb-2026-27",
-      "source": "MLB.com",
-      "published_at": "2026-12-02T05:05:34.890000+00:00"
-    },
-    {
       "id": "1c528c1156d62b93",
       "title_en": "Community Heroes Honored at Annual Phillies Charities, Inc. Holiday Reception",
-      "title_ja": "フィリーズ・チャリティーズ株式会社の年次ホリデーレセプションでコミュニティヒーローを称える",
+      "title_ja": "フィリーズ・チャリティーズ株式会社の毎年恒例のホリデーレセプションでコミュニティヒーローが表彰される",
       "url": "https://www.mlb.com/phillies/news/community-heroes-honored-at-annual-phillies-charities-inc-holiday-reception",
       "source": "MLB.com",
       "published_at": "2026-12-14T00:00:00+00:00"
@@ -68,7 +84,7 @@
     {
       "id": "b2b461d812deea2f",
       "title_en": "Rowand laid it all on the line for 'The Catch' -- and captured Philly hearts",
-      "title_ja": "ローランドは「ザ・キャッチ」のためにすべてを賭け、フィラデルフィアの心を掴みました",
+      "title_ja": "ローランドは「ザ・キャッチ」のためにすべてを賭け、フィラデルフィアの人々の心を掴みました",
       "url": "https://www.mlb.com/phillies/news/aaron-rowand-crashes-into-fence-to-make-catch-in-2006",
       "source": "MLB.com",
       "published_at": "2026-12-09T20:42:09.110000+00:00"
@@ -140,7 +156,7 @@
     {
       "id": "14865e2b8b62bcde",
       "title_en": "10 biggest trades in Phillies history",
-      "title_ja": "フィリーズの歴史上最大のトレード10件",
+      "title_ja": "フィリーズの歴史における最大のトレード10件",
       "url": "https://www.mlb.com/phillies/news/10-biggest-trades-in-phillies-history-c301104222",
       "source": "MLB.com",
       "published_at": "2026-11-06T16:57:00+00:00"
