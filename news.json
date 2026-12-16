@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:14:28.426675+00:00",
+  "updated_at": "2026-12-16T23:11:22.401054+00:00",
   "articles": [
     {
       "id": "f176402e869190c9",
@@ -18,6 +18,14 @@
       "published_at": "2026-12-14T00:00:00+00:00"
     },
     {
+      "id": "d13ff18cdc9c33c1",
+      "title_en": "Halladay made 1st postseason start a no-hitter ... and Phillies knew it early",
+      "title_ja": "ハロデイはポストシーズン初先発でノーヒットノーランを達成...フィリーズは早い段階でそれを察知していました",
+      "url": "https://www.mlb.com/phillies/news/roy-halladay-no-hitter-against-reds-2010-nlds",
+      "source": "MLB.com",
+      "published_at": "2026-12-16T20:05:47.482000+00:00"
+    },
+    {
       "id": "17ff4dc5f0927075",
       "title_en": "Phillies announce personnel moves in player development department",
       "title_ja": "フィリーズ、選手育成部門の人事異動を発表",
@@ -26,20 +34,20 @@
       "published_at": "2026-12-15T17:44:53.615000+00:00"
     },
     {
-      "id": "8ec89361f7676232",
-      "title_en": "Who will be the No. 1 prospect in each system one year from now?",
-      "title_ja": "1年後、各組織でナンバーワンのプロスペクトとなるのは誰でしょうか？",
-      "url": "https://www.mlb.com/phillies/news/predicting-each-team-s-top-prospect-at-end-of-2027",
-      "source": "MLB.com",
-      "published_at": "2026-12-16T00:00:00+00:00"
-    },
-    {
       "id": "27d9f6cabdec5049",
       "title_en": "FAQ on CBA negotiations between MLB and MLBPA",
       "title_ja": "MLBとMLBPA間のCBA交渉に関するよくある質問",
       "url": "https://www.mlb.com/phillies/news/why-is-there-a-lockout-in-mlb-2026-27",
       "source": "MLB.com",
       "published_at": "2026-12-02T05:05:34.890000+00:00"
+    },
+    {
+      "id": "8ec89361f7676232",
+      "title_en": "Who will be the No. 1 prospect in each system one year from now?",
+      "title_ja": "1年後、各組織でナンバーワンの有望選手となるのは誰でしょうか？",
+      "url": "https://www.mlb.com/phillies/news/predicting-each-team-s-top-prospect-at-end-of-2027",
+      "source": "MLB.com",
+      "published_at": "2026-12-16T00:00:00+00:00"
     },
     {
       "id": "efdf87a7167b2c40",
@@ -68,7 +76,7 @@
     {
       "id": "e3d98b3b33b97a8d",
       "title_en": "Dominant debuts: Phils who starred instantly",
-      "title_ja": "圧倒的なデビュー：すぐに活躍したフィリーズの選手たち",
+      "title_ja": "圧倒的なデビュー：すぐにスターとなったフィリーズの選手たち",
       "url": "https://www.mlb.com/phillies/news/phillies-best-debut-seasons",
       "source": "MLB.com",
       "published_at": "2026-12-10T15:46:00+00:00"
@@ -84,7 +92,7 @@
     {
       "id": "b2b461d812deea2f",
       "title_en": "Rowand laid it all on the line for 'The Catch' -- and captured Philly hearts",
-      "title_ja": "ローランド選手は「ザ・キャッチ」のためにすべてを賭け、フィラデルフィアの心を掴みました",
+      "title_ja": "ローランドは「ザ・キャッチ」のためにすべてを賭け、フィラデルフィアの心を掴みました",
       "url": "https://www.mlb.com/phillies/news/aaron-rowand-crashes-into-fence-to-make-catch-in-2006",
       "source": "MLB.com",
       "published_at": "2026-12-09T20:42:09.110000+00:00"
@@ -108,7 +116,7 @@
     {
       "id": "2822cc40c32d5354",
       "title_en": "Ranking the Phillies' top 5 catchers",
-      "title_ja": "フィリーズのトップ5捕手のランキング",
+      "title_ja": "フィリーズのトップ5キャッチャーのランキング",
       "url": "https://www.mlb.com/phillies/news/phillies-catchers-all-time-best",
       "source": "MLB.com",
       "published_at": "2026-12-07T17:09:00+00:00"
@@ -116,7 +124,7 @@
     {
       "id": "a39244b2e078af16",
       "title_en": "Here are the biggest comebacks in Phillies history",
-      "title_ja": "フィリーズの歴史上最大の逆転劇をご紹介します",
+      "title_ja": "フィリーズの歴史上最大のカムバックをご紹介します",
       "url": "https://www.mlb.com/phillies/news/biggest-comebacks-in-phillies-history",
       "source": "MLB.com",
       "published_at": "2026-12-05T02:58:54.778000+00:00"
@@ -124,7 +132,7 @@
     {
       "id": "3876a64513c47aa8",
       "title_en": "Best Phillies player to wear each uni number",
-      "title_ja": "各背番号を着用した最高のフィリーズ選手",
+      "title_ja": "各背番号を着用した歴代最高のフィリーズ選手",
       "url": "https://www.mlb.com/phillies/news/best-phillies-players-by-uniform-number",
       "source": "MLB.com",
       "published_at": "2026-02-10T01:11:00+00:00"
@@ -156,7 +164,7 @@
     {
       "id": "14865e2b8b62bcde",
       "title_en": "10 biggest trades in Phillies history",
-      "title_ja": "フィリーズの歴史における最大のトレード10件",
+      "title_ja": "フィリーズの歴史上最大のトレード10件",
       "url": "https://www.mlb.com/phillies/news/10-biggest-trades-in-phillies-history-c301104222",
       "source": "MLB.com",
       "published_at": "2026-11-06T16:57:00+00:00"
