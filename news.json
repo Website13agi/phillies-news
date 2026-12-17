@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:25:54.555011+00:00",
+  "updated_at": "2026-12-17T10:19:54.109654+00:00",
   "articles": [
     {
       "id": "f176402e869190c9",
@@ -12,10 +12,10 @@
     {
       "id": "872bf5359c768da8",
       "title_en": "Phillies All-Time Lists & Trivia",
-      "title_ja": "フィリーズの歴代ランキング＆トリビア",
+      "title_ja": "フィリーズの歴代リスト＆トリビア",
       "url": "https://www.mlb.com/phillies/news/topic/phillies-history-trivia",
       "source": "MLB.com",
-      "published_at": "2026-12-14T00:00:00+00:00"
+      "published_at": "2026-12-16T00:00:00+00:00"
     },
     {
       "id": "b9ccb81ce1c5e9b4",
@@ -68,7 +68,7 @@
     {
       "id": "e4ed22e6ed1d861f",
       "title_en": "Philly phone tag: Rose passes Musial in '81, then chats up Reagan",
-      "title_ja": "フィラデルフィアの電話のやり取り：ローズは1981年にミュージアルを抜き、その後レーガンと会話",
+      "title_ja": "フィラデルフィアの電話のやり取り：ローズは1981年にミュージアルを追い抜き、その後レーガンと会話",
       "url": "https://www.mlb.com/phillies/news/when-pete-rose-set-nl-hits-record",
       "source": "MLB.com",
       "published_at": "2026-12-14T21:19:15.080000+00:00"
@@ -76,7 +76,7 @@
     {
       "id": "1c528c1156d62b93",
       "title_en": "Community Heroes Honored at Annual Phillies Charities, Inc. Holiday Reception",
-      "title_ja": "フィリーズ・チャリティーズ株式会社の毎年恒例のホリデーレセプションでコミュニティヒーローが表彰される",
+      "title_ja": "フィリーズ・チャリティーズ株式会社の年次ホリデーレセプションでコミュニティヒーローが表彰される",
       "url": "https://www.mlb.com/phillies/news/community-heroes-honored-at-annual-phillies-charities-inc-holiday-reception",
       "source": "MLB.com",
       "published_at": "2026-12-14T00:00:00+00:00"
@@ -84,7 +84,7 @@
     {
       "id": "e3d98b3b33b97a8d",
       "title_en": "Dominant debuts: Phils who starred instantly",
-      "title_ja": "圧倒的なデビュー：すぐに活躍したフィリーズの選手たち",
+      "title_ja": "圧倒的なデビュー：すぐにスターとなったフィリーズの選手たち",
       "url": "https://www.mlb.com/phillies/news/phillies-best-debut-seasons",
       "source": "MLB.com",
       "published_at": "2026-12-10T15:46:00+00:00"
@@ -100,7 +100,7 @@
     {
       "id": "b2b461d812deea2f",
       "title_en": "Rowand laid it all on the line for 'The Catch' -- and captured Philly hearts",
-      "title_ja": "ローランド選手は「ザ・キャッチ」のためにすべてを賭け、フィラデルフィアの心を掴みました",
+      "title_ja": "ローランドは「ザ・キャッチ」のためにすべてを賭け、フィラデルフィアの心を掴みました",
       "url": "https://www.mlb.com/phillies/news/aaron-rowand-crashes-into-fence-to-make-catch-in-2006",
       "source": "MLB.com",
       "published_at": "2026-12-09T20:42:09.110000+00:00"
@@ -124,7 +124,7 @@
     {
       "id": "2822cc40c32d5354",
       "title_en": "Ranking the Phillies' top 5 catchers",
-      "title_ja": "フィリーズのトップ5捕手のランキング",
+      "title_ja": "フィリーズのトップ5キャッチャーのランキング",
       "url": "https://www.mlb.com/phillies/news/phillies-catchers-all-time-best",
       "source": "MLB.com",
       "published_at": "2026-12-07T17:09:00+00:00"
@@ -164,7 +164,7 @@
     {
       "id": "ef011cba90a089eb",
       "title_en": "Top 10 moments in Citizens Bank Park history",
-      "title_ja": "シチズンズ・バンク・パークの歴史におけるベスト10の瞬間",
+      "title_ja": "シチズンズ・バンク・パークの歴史におけるトップ10の瞬間",
       "url": "https://www.mlb.com/phillies/news/citizens-bank-park-best-moments",
       "source": "MLB.com",
       "published_at": "2026-11-05T15:57:00+00:00"
