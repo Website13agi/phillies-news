@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:29:18.707170+00:00",
+  "updated_at": "2026-12-19T23:23:33.917508+00:00",
   "articles": [
     {
       "id": "f176402e869190c9",
@@ -20,7 +20,7 @@
     {
       "id": "0a6df108956845ea",
       "title_en": "The Phillies wanted inside-the-park HRs ... and Monty's Angle delivered",
-      "title_ja": "フィリーズはインサイド・ザ・パーク本塁打を望んでおり、モンティーズ・アングルがそれを実現しました。",
+      "title_ja": "フィリーズはインサイド・ザ・パーク本塁打を望んでおり...モンティーズ・アングルがそれを実現しました",
       "url": "https://www.mlb.com/phillies/news/monty-s-angle-citizens-bank-park",
       "source": "MLB.com",
       "published_at": "2026-12-18T23:18:46.452000+00:00"
@@ -44,7 +44,7 @@
     {
       "id": "b9ccb81ce1c5e9b4",
       "title_en": "The youngest ranked pitching prospect in each farm system",
-      "title_ja": "各ファームシステムで最も若いランクの有望な投手",
+      "title_ja": "各ファームシステムで最も若いランクの投手見込み選手",
       "url": "https://www.mlb.com/phillies/news/youngest-ranked-pitching-prospect-on-each-team-2026",
       "source": "MLB.com",
       "published_at": "2026-12-17T00:23:15.926000+00:00"
@@ -52,7 +52,7 @@
     {
       "id": "d13ff18cdc9c33c1",
       "title_en": "Halladay made 1st postseason start a no-hitter ... and Phillies knew it early",
-      "title_ja": "ハロデイはポストシーズン初先発でノーヒットノーランを達成...フィリーズは早い段階でそれを察知していました",
+      "title_ja": "ハラデイはポストシーズン初登板でノーヒットノーランを達成...フィリーズは早い段階でその可能性に気づいていた",
       "url": "https://www.mlb.com/phillies/news/roy-halladay-no-hitter-against-reds-2010-nlds",
       "source": "MLB.com",
       "published_at": "2026-12-16T20:05:47.482000+00:00"
@@ -68,7 +68,7 @@
     {
       "id": "8ec89361f7676232",
       "title_en": "Who will be the No. 1 prospect in each system one year from now?",
-      "title_ja": "1年後、各システムでナンバーワンのプロスペクトとなるのは誰でしょうか？",
+      "title_ja": "1年後、各組織でナンバーワンのプロスペクトとなるのは誰でしょうか？",
       "url": "https://www.mlb.com/phillies/news/predicting-each-team-s-top-prospect-at-end-of-2027",
       "source": "MLB.com",
       "published_at": "2026-12-16T00:00:00+00:00"
@@ -76,7 +76,7 @@
     {
       "id": "efdf87a7167b2c40",
       "title_en": "Phillies’ Top 5 first basemen",
-      "title_ja": "フィリーズのトップ5ファーストベースマン",
+      "title_ja": "フィリーズのトップ5ファースト",
       "url": "https://www.mlb.com/phillies/news/phillies-all-time-best-first-basemen",
       "source": "MLB.com",
       "published_at": "2026-12-14T15:44:00+00:00"
@@ -116,7 +116,7 @@
     {
       "id": "b2b461d812deea2f",
       "title_en": "Rowand laid it all on the line for 'The Catch' -- and captured Philly hearts",
-      "title_ja": "ローランドは「ザ・キャッチ」のためにすべてを賭け、フィラデルフィアの心を掴みました",
+      "title_ja": "ローランド選手は「ザ・キャッチ」のためにすべてを賭け、フィラデルフィアの心を掴みました",
       "url": "https://www.mlb.com/phillies/news/aaron-rowand-crashes-into-fence-to-make-catch-in-2006",
       "source": "MLB.com",
       "published_at": "2026-12-09T20:42:09.110000+00:00"
@@ -140,7 +140,7 @@
     {
       "id": "2822cc40c32d5354",
       "title_en": "Ranking the Phillies' top 5 catchers",
-      "title_ja": "フィリーズのトップ5捕手のランキング",
+      "title_ja": "フィリーズのトップ5キャッチャーランキング",
       "url": "https://www.mlb.com/phillies/news/phillies-catchers-all-time-best",
       "source": "MLB.com",
       "published_at": "2026-12-07T17:09:00+00:00"
@@ -188,7 +188,7 @@
     {
       "id": "14865e2b8b62bcde",
       "title_en": "10 biggest trades in Phillies history",
-      "title_ja": "フィリーズの歴史における最大のトレード10件",
+      "title_ja": "フィリーズの歴史上最大のトレード10件",
       "url": "https://www.mlb.com/phillies/news/10-biggest-trades-in-phillies-history-c301104222",
       "source": "MLB.com",
       "published_at": "2026-11-06T16:57:00+00:00"
@@ -204,7 +204,7 @@
     {
       "id": "9088d115f310c384",
       "title_en": "10 players you forgot played for the Phillies",
-      "title_ja": "フィリーズでプレーしたことを忘れていた10人の選手",
+      "title_ja": "フィリーズでプレーしていたことを忘れていた10人の選手",
       "url": "https://www.mlb.com/phillies/news/10-players-you-forgot-were-phillies-c303548326",
       "source": "MLB.com",
       "published_at": "2021-12-01T21:49:00+00:00"
