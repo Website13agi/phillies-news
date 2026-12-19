@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:39:23.934780+00:00",
+  "updated_at": "2026-12-19T01:02:29.335711+00:00",
   "articles": [
     {
       "id": "f176402e869190c9",
@@ -18,20 +18,20 @@
       "published_at": "2026-12-17T00:00:00+00:00"
     },
     {
+      "id": "0a6df108956845ea",
+      "title_en": "The Phillies wanted inside-the-park HRs ... and Monty's Angle delivered",
+      "title_ja": "フィリーズはインサイド・ザ・パーク本塁打を望んでおり...モンティーズ・アングルがそれを実現しました",
+      "url": "https://www.mlb.com/phillies/news/monty-s-angle-citizens-bank-park",
+      "source": "MLB.com",
+      "published_at": "2026-12-18T23:18:46.452000+00:00"
+    },
+    {
       "id": "8c6d3a55438a307d",
       "title_en": "Phillies' Top 5 homegrown Draft picks",
       "title_ja": "フィリーズのドラフト上位5位指名選手",
       "url": "https://www.mlb.com/phillies/news/best-mlb-draft-picks-in-phillies-history",
       "source": "MLB.com",
       "published_at": "2026-12-17T15:08:00+00:00"
-    },
-    {
-      "id": "b9ccb81ce1c5e9b4",
-      "title_en": "The youngest ranked pitching prospect in each farm system",
-      "title_ja": "各ファームシステムで最も若いランクの有望な投手",
-      "url": "https://www.mlb.com/phillies/news/youngest-ranked-pitching-prospect-on-each-team-2026",
-      "source": "MLB.com",
-      "published_at": "2026-12-17T00:23:15.926000+00:00"
     },
     {
       "id": "27d9f6cabdec5049",
@@ -42,9 +42,17 @@
       "published_at": "2026-12-02T05:05:34.890000+00:00"
     },
     {
+      "id": "b9ccb81ce1c5e9b4",
+      "title_en": "The youngest ranked pitching prospect in each farm system",
+      "title_ja": "各ファームシステムで最も若いランクの有望な投手",
+      "url": "https://www.mlb.com/phillies/news/youngest-ranked-pitching-prospect-on-each-team-2026",
+      "source": "MLB.com",
+      "published_at": "2026-12-17T00:23:15.926000+00:00"
+    },
+    {
       "id": "d13ff18cdc9c33c1",
       "title_en": "Halladay made 1st postseason start a no-hitter ... and Phillies knew it early",
-      "title_ja": "ハロデイはポストシーズン初登板でノーヒットノーランを達成...フィリーズは早い段階でそれを察知していました",
+      "title_ja": "ハラデイはポストシーズン初登板でノーヒットノーランを達成...フィリーズは早い段階でそれを察知していました",
       "url": "https://www.mlb.com/phillies/news/roy-halladay-no-hitter-against-reds-2010-nlds",
       "source": "MLB.com",
       "published_at": "2026-12-16T20:05:47.482000+00:00"
@@ -60,7 +68,7 @@
     {
       "id": "8ec89361f7676232",
       "title_en": "Who will be the No. 1 prospect in each system one year from now?",
-      "title_ja": "1年後、各組織でナンバーワンのプロスペクトとなるのは誰でしょうか？",
+      "title_ja": "1年後、各組織でナンバーワンの有望選手となるのは誰でしょうか？",
       "url": "https://www.mlb.com/phillies/news/predicting-each-team-s-top-prospect-at-end-of-2027",
       "source": "MLB.com",
       "published_at": "2026-12-16T00:00:00+00:00"
@@ -68,7 +76,7 @@
     {
       "id": "efdf87a7167b2c40",
       "title_en": "Phillies’ Top 5 first basemen",
-      "title_ja": "フィリーズのトップ5ファーストベースマン",
+      "title_ja": "フィリーズのトップ5ファースト",
       "url": "https://www.mlb.com/phillies/news/phillies-all-time-best-first-basemen",
       "source": "MLB.com",
       "published_at": "2026-12-14T15:44:00+00:00"
@@ -84,7 +92,7 @@
     {
       "id": "1c528c1156d62b93",
       "title_en": "Community Heroes Honored at Annual Phillies Charities, Inc. Holiday Reception",
-      "title_ja": "フィリーズ・チャリティーズ株式会社の毎年恒例のホリデーレセプションでコミュニティヒーローが表彰される",
+      "title_ja": "フィリーズ・チャリティーズ株式会社の毎年恒例のホリデーレセプションでコミュニティヒーローを表彰",
       "url": "https://www.mlb.com/phillies/news/community-heroes-honored-at-annual-phillies-charities-inc-holiday-reception",
       "source": "MLB.com",
       "published_at": "2026-12-14T00:00:00+00:00"
@@ -132,7 +140,7 @@
     {
       "id": "2822cc40c32d5354",
       "title_en": "Ranking the Phillies' top 5 catchers",
-      "title_ja": "フィリーズのトップ5捕手のランキング",
+      "title_ja": "フィリーズのトップ5捕手をランキング",
       "url": "https://www.mlb.com/phillies/news/phillies-catchers-all-time-best",
       "source": "MLB.com",
       "published_at": "2026-12-07T17:09:00+00:00"
@@ -172,7 +180,7 @@
     {
       "id": "ef011cba90a089eb",
       "title_en": "Top 10 moments in Citizens Bank Park history",
-      "title_ja": "シチズンズ・バンク・パークの歴史におけるトップ10の瞬間",
+      "title_ja": "シチズンズ・バンク・パークの歴史におけるベスト10の瞬間",
       "url": "https://www.mlb.com/phillies/news/citizens-bank-park-best-moments",
       "source": "MLB.com",
       "published_at": "2026-11-05T15:57:00+00:00"
