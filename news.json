@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T18:09:15.469310+00:00",
+  "updated_at": "2026-12-22T00:57:38.299580+00:00",
   "articles": [
     {
       "id": "f176402e869190c9",
@@ -20,7 +20,7 @@
     {
       "id": "e4bee4e522c62098",
       "title_en": "Phillies' Top 5 second basemen: Zolecki's take",
-      "title_ja": "フィリーズの歴代二塁手トップ5：ゾレッキの視点",
+      "title_ja": "フィリーズの歴代トップ5セカンドベースマン：ゾレッキの意見",
       "url": "https://www.mlb.com/phillies/news/phillies-all-time-best-second-basemen",
       "source": "MLB.com",
       "published_at": "2026-12-21T16:14:00+00:00"
@@ -36,7 +36,7 @@
     {
       "id": "27d9f6cabdec5049",
       "title_en": "FAQ on CBA negotiations between MLB and MLBPA",
-      "title_ja": "MLBとMLBPA間のCBA交渉に関するよくある質問",
+      "title_ja": "MLBとMLBPAのCBA交渉に関するよくある質問",
       "url": "https://www.mlb.com/phillies/news/why-is-there-a-lockout-in-mlb-2026-27",
       "source": "MLB.com",
       "published_at": "2026-12-02T05:05:34.890000+00:00"
@@ -44,7 +44,7 @@
     {
       "id": "0a6df108956845ea",
       "title_en": "The Phillies wanted inside-the-park HRs ... and Monty's Angle delivered",
-      "title_ja": "フィリーズはインサイド・ザ・パーク本塁打を望んでおり...モンティーズ・アングルがそれを実現しました",
+      "title_ja": "フィリーズはインサイド・ザ・パーク・ホームランを望んでおり...モンティーズ・アングルがそれを実現しました",
       "url": "https://www.mlb.com/phillies/news/monty-s-angle-citizens-bank-park",
       "source": "MLB.com",
       "published_at": "2026-12-18T23:18:46.452000+00:00"
@@ -52,7 +52,7 @@
     {
       "id": "1e1eac3470ffc95b",
       "title_en": "Ranking the top playoff heroes on the 2027 Hall of Fame ballot",
-      "title_ja": "2027年殿堂入り候補者の上位プレーオフヒーローをランキング",
+      "title_ja": "2027年殿堂入り候補者の上位プレーオフヒーローのランキング",
       "url": "https://www.mlb.com/phillies/news/top-playoff-performers-on-2027-mlb-hall-of-fame-ballot",
       "source": "MLB.com",
       "published_at": "2026-12-21T02:46:25.510000+00:00"
@@ -92,7 +92,7 @@
     {
       "id": "d13ff18cdc9c33c1",
       "title_en": "Halladay made 1st postseason start a no-hitter ... and Phillies knew it early",
-      "title_ja": "ハラデイはポストシーズン初登板でノーヒットノーランを達成...フィリーズは早い段階でそれを察知していました",
+      "title_ja": "ハラデイはポストシーズン初登板でノーヒットノーランを達成...フィリーズは早い段階でその可能性に気づいていた",
       "url": "https://www.mlb.com/phillies/news/roy-halladay-no-hitter-against-reds-2010-nlds",
       "source": "MLB.com",
       "published_at": "2026-12-16T20:05:47.482000+00:00"
@@ -108,7 +108,7 @@
     {
       "id": "8ec89361f7676232",
       "title_en": "Who will be the No. 1 prospect in each system one year from now?",
-      "title_ja": "1年後、各組織でナンバーワンのプロスペクトとなるのは誰でしょうか？",
+      "title_ja": "1年後、各組織でナンバーワンの有望選手となるのは誰でしょうか？",
       "url": "https://www.mlb.com/phillies/news/predicting-each-team-s-top-prospect-at-end-of-2027",
       "source": "MLB.com",
       "published_at": "2026-12-16T00:00:00+00:00"
@@ -124,7 +124,7 @@
     {
       "id": "e4ed22e6ed1d861f",
       "title_en": "Philly phone tag: Rose passes Musial in '81, then chats up Reagan",
-      "title_ja": "フィラデルフィアの電話のやり取り：ローズさんが1981年にミュージアルさんに電話をかけ、その後レーガン大統領と会話",
+      "title_ja": "フィラデルフィアの電話のやり取り：ローズが1981年にミュージアルを追い抜き、その後レーガンと会話",
       "url": "https://www.mlb.com/phillies/news/when-pete-rose-set-nl-hits-record",
       "source": "MLB.com",
       "published_at": "2026-12-14T21:19:15.080000+00:00"
@@ -132,7 +132,7 @@
     {
       "id": "1c528c1156d62b93",
       "title_en": "Community Heroes Honored at Annual Phillies Charities, Inc. Holiday Reception",
-      "title_ja": "フィリーズ・チャリティーズ株式会社の毎年恒例のホリデーレセプションでコミュニティヒーローが表彰される",
+      "title_ja": "フィリーズ・チャリティーズ株式会社の年次ホリデーレセプションでコミュニティヒーローを称える",
       "url": "https://www.mlb.com/phillies/news/community-heroes-honored-at-annual-phillies-charities-inc-holiday-reception",
       "source": "MLB.com",
       "published_at": "2026-12-14T00:00:00+00:00"
@@ -156,7 +156,7 @@
     {
       "id": "b2b461d812deea2f",
       "title_en": "Rowand laid it all on the line for 'The Catch' -- and captured Philly hearts",
-      "title_ja": "ローランド選手は「ザ・キャッチ」のためにすべてを賭け、フィラデルフィアの心を掴みました",
+      "title_ja": "ローランドは「ザ・キャッチ」のためにすべてを賭け、フィラデルフィアの心を掴みました",
       "url": "https://www.mlb.com/phillies/news/aaron-rowand-crashes-into-fence-to-make-catch-in-2006",
       "source": "MLB.com",
       "published_at": "2026-12-09T20:42:09.110000+00:00"
@@ -180,7 +180,7 @@
     {
       "id": "2822cc40c32d5354",
       "title_en": "Ranking the Phillies' top 5 catchers",
-      "title_ja": "フィリーズのトップ5キャッチャーのランキング",
+      "title_ja": "フィリーズのトップ5捕手のランキング",
       "url": "https://www.mlb.com/phillies/news/phillies-catchers-all-time-best",
       "source": "MLB.com",
       "published_at": "2026-12-07T17:09:00+00:00"
@@ -188,7 +188,7 @@
     {
       "id": "a39244b2e078af16",
       "title_en": "Here are the biggest comebacks in Phillies history",
-      "title_ja": "フィリーズの歴史上最大のカムバックをご紹介します",
+      "title_ja": "フィリーズの歴史上最大の逆転劇をご紹介します",
       "url": "https://www.mlb.com/phillies/news/biggest-comebacks-in-phillies-history",
       "source": "MLB.com",
       "published_at": "2026-12-05T02:58:54.778000+00:00"
