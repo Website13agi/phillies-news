@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:24:50.177690+00:00",
+  "updated_at": "2026-12-22T15:14:21.861272+00:00",
   "articles": [
     {
       "id": "f176402e869190c9",
@@ -18,12 +18,28 @@
       "published_at": "2026-12-21T00:00:00+00:00"
     },
     {
+      "id": "a3e20737d20dd97e",
+      "title_en": "The Top 10 moments of Carlton's career",
+      "title_ja": "カールトン選手のキャリアにおけるベスト10の瞬間",
+      "url": "https://www.mlb.com/phillies/news/steve-carlton-top-moments-of-career",
+      "source": "MLB.com",
+      "published_at": "2026-12-22T14:19:00+00:00"
+    },
+    {
       "id": "e4bee4e522c62098",
       "title_en": "Phillies' Top 5 second basemen: Zolecki's take",
-      "title_ja": "フィリーズの歴代トップ5セカンドベースマン：ゾレッキの視点",
+      "title_ja": "フィリーズの歴代セカンドベースマン トップ5：ゾレッキの視点",
       "url": "https://www.mlb.com/phillies/news/phillies-all-time-best-second-basemen",
       "source": "MLB.com",
       "published_at": "2026-12-21T16:14:00+00:00"
+    },
+    {
+      "id": "27d9f6cabdec5049",
+      "title_en": "FAQ on CBA negotiations between MLB and MLBPA",
+      "title_ja": "MLBとMLBPA間のCBA交渉に関するよくある質問",
+      "url": "https://www.mlb.com/phillies/news/why-is-there-a-lockout-in-mlb-2026-27",
+      "source": "MLB.com",
+      "published_at": "2026-12-02T05:05:34.890000+00:00"
     },
     {
       "id": "11f27babc2129187",
@@ -34,17 +50,9 @@
       "published_at": "2026-12-20T04:12:00+00:00"
     },
     {
-      "id": "27d9f6cabdec5049",
-      "title_en": "FAQ on CBA negotiations between MLB and MLBPA",
-      "title_ja": "MLBとMLBPAのCBA交渉に関するよくある質問",
-      "url": "https://www.mlb.com/phillies/news/why-is-there-a-lockout-in-mlb-2026-27",
-      "source": "MLB.com",
-      "published_at": "2026-12-02T05:05:34.890000+00:00"
-    },
-    {
       "id": "0a6df108956845ea",
       "title_en": "The Phillies wanted inside-the-park HRs ... and Monty's Angle delivered",
-      "title_ja": "フィリーズはインサイド・ザ・パーク本塁打を望んでおり...モンティーズ・アングルがそれを実現しました",
+      "title_ja": "フィリーズはインサイド・ザ・パーク本塁打を望んでいました...そしてモンティーズ・アングルがそれを実現しました",
       "url": "https://www.mlb.com/phillies/news/monty-s-angle-citizens-bank-park",
       "source": "MLB.com",
       "published_at": "2026-12-18T23:18:46.452000+00:00"
@@ -84,7 +92,7 @@
     {
       "id": "b9ccb81ce1c5e9b4",
       "title_en": "The youngest ranked pitching prospect in each farm system",
-      "title_ja": "各ファームシステムで最も若いランクの有望な投手",
+      "title_ja": "各ファームシステムで最も若いランクの投手見込み選手",
       "url": "https://www.mlb.com/phillies/news/youngest-ranked-pitching-prospect-on-each-team-2026",
       "source": "MLB.com",
       "published_at": "2026-12-17T00:23:15.926000+00:00"
@@ -92,7 +100,7 @@
     {
       "id": "d13ff18cdc9c33c1",
       "title_en": "Halladay made 1st postseason start a no-hitter ... and Phillies knew it early",
-      "title_ja": "ハロデイはポストシーズン初先発でノーヒットノーランを達成...フィリーズは早い段階でそれを察知していました",
+      "title_ja": "ハラデイはポストシーズン初登板でノーヒットノーランを達成...フィリーズは早い段階でそれを察知していました",
       "url": "https://www.mlb.com/phillies/news/roy-halladay-no-hitter-against-reds-2010-nlds",
       "source": "MLB.com",
       "published_at": "2026-12-16T20:05:47.482000+00:00"
@@ -108,7 +116,7 @@
     {
       "id": "8ec89361f7676232",
       "title_en": "Who will be the No. 1 prospect in each system one year from now?",
-      "title_ja": "1年後、各組織でナンバーワンの有望選手となるのは誰でしょうか？",
+      "title_ja": "1年後、各システムでナンバーワンの有望選手となるのは誰でしょうか？",
       "url": "https://www.mlb.com/phillies/news/predicting-each-team-s-top-prospect-at-end-of-2027",
       "source": "MLB.com",
       "published_at": "2026-12-16T00:00:00+00:00"
@@ -124,7 +132,7 @@
     {
       "id": "e4ed22e6ed1d861f",
       "title_en": "Philly phone tag: Rose passes Musial in '81, then chats up Reagan",
-      "title_ja": "フィラデルフィアの電話のやり取り：ローズは1981年にミュージアルを追い抜き、その後レーガンと会話",
+      "title_ja": "フィラデルフィアの電話のやり取り：ローズが1981年にミュージアルを抜き、その後レーガンと会話",
       "url": "https://www.mlb.com/phillies/news/when-pete-rose-set-nl-hits-record",
       "source": "MLB.com",
       "published_at": "2026-12-14T21:19:15.080000+00:00"
@@ -132,7 +140,7 @@
     {
       "id": "1c528c1156d62b93",
       "title_en": "Community Heroes Honored at Annual Phillies Charities, Inc. Holiday Reception",
-      "title_ja": "フィリーズ・チャリティーズ株式会社の毎年恒例のホリデーレセプションでコミュニティヒーローが表彰される",
+      "title_ja": "フィリーズ・チャリティーズ株式会社の毎年恒例のホリデー・レセプションでコミュニティヒーローが表彰される",
       "url": "https://www.mlb.com/phillies/news/community-heroes-honored-at-annual-phillies-charities-inc-holiday-reception",
       "source": "MLB.com",
       "published_at": "2026-12-14T00:00:00+00:00"
@@ -140,7 +148,7 @@
     {
       "id": "e3d98b3b33b97a8d",
       "title_en": "Dominant debuts: Phils who starred instantly",
-      "title_ja": "圧倒的なデビュー：すぐにスターとなったフィリーズの選手たち",
+      "title_ja": "圧倒的なデビュー：すぐに活躍したフィリーズの選手たち",
       "url": "https://www.mlb.com/phillies/news/phillies-best-debut-seasons",
       "source": "MLB.com",
       "published_at": "2026-12-10T15:46:00+00:00"
@@ -180,7 +188,7 @@
     {
       "id": "2822cc40c32d5354",
       "title_en": "Ranking the Phillies' top 5 catchers",
-      "title_ja": "フィリーズのトップ5キャッチャーランキング",
+      "title_ja": "フィリーズのトップ5捕手のランキング",
       "url": "https://www.mlb.com/phillies/news/phillies-catchers-all-time-best",
       "source": "MLB.com",
       "published_at": "2026-12-07T17:09:00+00:00"
@@ -196,18 +204,10 @@
     {
       "id": "3876a64513c47aa8",
       "title_en": "Best Phillies player to wear each uni number",
-      "title_ja": "各背番号をつけた歴代最高のフィリーズ選手",
+      "title_ja": "各背番号を着用した歴代最高のフィリーズ選手",
       "url": "https://www.mlb.com/phillies/news/best-phillies-players-by-uniform-number",
       "source": "MLB.com",
       "published_at": "2026-02-10T01:11:00+00:00"
-    },
-    {
-      "id": "7b5f537b50412f0c",
-      "title_en": "The Padres-Phillies game that ended at 4:40 a.m.",
-      "title_ja": "午前4時40分に終了したパドレス対フィリーズの試合",
-      "url": "https://www.mlb.com/phillies/news/remembering-padres-phillies-marathon-game-in-1993",
-      "source": "MLB.com",
-      "published_at": "2026-12-04T17:40:37.322000+00:00"
     }
   ]
 }
