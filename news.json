@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:07:11.918124+00:00",
+  "updated_at": "2027-01-01T11:40:23.175131+00:00",
   "articles": [
     {
       "id": "f176402e869190c9",
@@ -12,10 +12,10 @@
     {
       "id": "872bf5359c768da8",
       "title_en": "Phillies All-Time Lists & Trivia",
-      "title_ja": "フィリーズの歴代ランキング＆トリビア",
+      "title_ja": "フィリーズの歴代リスト＆トリビア",
       "url": "https://www.mlb.com/phillies/news/topic/phillies-history-trivia",
       "source": "MLB.com",
-      "published_at": "2026-12-24T00:00:00+00:00"
+      "published_at": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "67d926a1e71de816",
@@ -116,7 +116,7 @@
     {
       "id": "e4bee4e522c62098",
       "title_en": "Phillies' Top 5 second basemen: Zolecki's take",
-      "title_ja": "フィリーズの歴代トップ5セカンドベースマン：ゾレッキの意見",
+      "title_ja": "フィリーズの歴代トップ5セカンドベースマン：ゾレッキの視点",
       "url": "https://www.mlb.com/phillies/news/phillies-all-time-best-second-basemen",
       "source": "MLB.com",
       "published_at": "2026-12-21T16:14:00+00:00"
@@ -132,7 +132,7 @@
     {
       "id": "0a6df108956845ea",
       "title_en": "The Phillies wanted inside-the-park HRs ... and Monty's Angle delivered",
-      "title_ja": "フィリーズはインサイド・ザ・パーク・ホームランを望んでおり...モンティーズ・アングルがそれを実現しました",
+      "title_ja": "フィリーズはインサイド・ザ・パーク本塁打を望んでおり...モンティーズ・アングルがそれを実現しました",
       "url": "https://www.mlb.com/phillies/news/monty-s-angle-citizens-bank-park",
       "source": "MLB.com",
       "published_at": "2026-12-18T23:18:46.452000+00:00"
@@ -140,7 +140,7 @@
     {
       "id": "1e1eac3470ffc95b",
       "title_en": "Ranking the top playoff heroes on the 2027 Hall of Fame ballot",
-      "title_ja": "2027年殿堂入り候補者の上位プレーオフヒーローのランキング",
+      "title_ja": "2027年殿堂入り候補者の上位プレーオフヒーローをランキング",
       "url": "https://www.mlb.com/phillies/news/top-playoff-performers-on-2027-mlb-hall-of-fame-ballot",
       "source": "MLB.com",
       "published_at": "2026-12-21T02:46:25.510000+00:00"
@@ -196,7 +196,7 @@
     {
       "id": "8ec89361f7676232",
       "title_en": "Who will be the No. 1 prospect in each system one year from now?",
-      "title_ja": "1年後、各システムでナンバーワンのプロスペクトとなるのは誰でしょうか？",
+      "title_ja": "1年後、各組織でナンバーワンのプロスペクトとなるのは誰でしょうか？",
       "url": "https://www.mlb.com/phillies/news/predicting-each-team-s-top-prospect-at-end-of-2027",
       "source": "MLB.com",
       "published_at": "2026-12-16T00:00:00+00:00"
